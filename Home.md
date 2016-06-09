@@ -11,3 +11,7 @@ tapchordは、和音(コード)を再生するための、Android用電子音楽
 tapchord is a musical tool for Android smartphones to play "chords". You can easily play chords by tapping chord buttons placed by order of the Circle of Fifths, which is the same as chord buttons on MIDI Chord Helper made by Akiyoshi Kamide.
 
 You can also enjoy visual effects like the musical instrument called "Innocencer" or "Ano-gakki (That instrument)", which appears in the video "Innocence" , by tapping "Darken" button.
+
+
+
+https://play.google.com/store/apps/details?id=jp.nita.tapchord
